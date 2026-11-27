@@ -1,6 +1,6 @@
 ### Hi, I'm Denis
 
-I run a homelab and like building small tools that keep my data at home.
+I run a homelab and like building tools.
 
 **Projects**
 
@@ -11,4 +11,4 @@ I run a homelab and like building small tools that keep my data at home.
 
 **Tools I use**
 
-Python · Go · C# · Docker · Proxmox · TrueNAS · Tailscale
+AI · Python · Go · C# · Docker · Proxmox
